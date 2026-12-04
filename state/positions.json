@@ -20,8 +20,10 @@
     "last_buy_price": 372872.49999999994,
     "last_buy_date": "2026-11-25",
     "peak_qty": 3,
-    "sold_levels": [],
-    "invested": 1230228.9999999998
+    "sold_levels": [
+      0
+    ],
+    "invested": 820152.6666666665
   },
   "000270": {
     "tranches": 2,
