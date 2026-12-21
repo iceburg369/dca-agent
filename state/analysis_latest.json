@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:10:20",
+  "generated_at": "2026-12-21T10:12:25",
   "llm_used": false,
   "llm_calls": 0,
   "llm_label": "Amazon Nova API (nova-2-lite-v1)",
@@ -8,9 +8,9 @@
     "score": 38.0,
     "regime": "risk_off",
     "signals": [
-      "코스피 200일선 아래 (5,064 / 6,513)",
-      "코스피 고점 대비 -44% — 약세장 (분할매수에는 기회일 수 있음)",
-      "원/달러 60일 -1.6% 안정",
+      "코스피 200일선 아래 (5,150 / 6,491)",
+      "코스피 고점 대비 -43% — 약세장 (분할매수에는 기회일 수 있음)",
+      "원/달러 60일 +1.2% 안정",
       "미국 10년 금리 60일 -0.31%p 하락 — 성장주 우호"
     ]
   },
@@ -18,50 +18,50 @@
     "ai_semiconductor": {
       "name": "반도체·AI 인프라 (HBM, 메모리)",
       "stage": "current",
-      "score": 77.8,
-      "rel_strength_90d": -0.045,
+      "score": 76.8,
+      "rel_strength_90d": -0.064,
       "summary": ""
     },
     "power_grid": {
       "name": "전력기기 (변압기·전력망)",
       "stage": "next",
-      "score": 71.0,
-      "rel_strength_90d": -0.02,
+      "score": 72.8,
+      "rel_strength_90d": 0.016,
       "summary": ""
     },
     "shipbuilding": {
       "name": "조선",
       "stage": "next",
-      "score": 55.9,
-      "rel_strength_90d": -0.081,
+      "score": 57.4,
+      "rel_strength_90d": -0.052,
       "summary": ""
     },
     "defense": {
       "name": "방산",
       "stage": "next",
-      "score": 51.4,
-      "rel_strength_90d": -0.132,
+      "score": 50.0,
+      "rel_strength_90d": -0.16,
       "summary": ""
     },
     "nuclear": {
       "name": "원전·SMR",
       "stage": "future",
-      "score": 52.0,
-      "rel_strength_90d": -0.225,
+      "score": 54.4,
+      "rel_strength_90d": -0.151,
       "summary": ""
     },
     "robotics": {
       "name": "휴머노이드·피지컬 AI (액추에이터·센서)",
       "stage": "future",
       "score": 75.0,
-      "rel_strength_90d": 0.336,
+      "rel_strength_90d": 0.341,
       "summary": ""
     },
     "bio": {
       "name": "바이오 (CDMO·플랫폼 기술수출)",
       "stage": "future",
       "score": 65.0,
-      "rel_strength_90d": 0.251,
+      "rel_strength_90d": 0.22,
       "summary": ""
     },
     "value_up": {
@@ -74,22 +74,22 @@
     "battery_ess": {
       "name": "2차전지·ESS (AI 데이터센터 전력 저장)",
       "stage": "next",
-      "score": 70.0,
-      "rel_strength_90d": 0.16,
+      "score": 72.0,
+      "rel_strength_90d": 0.21,
       "summary": ""
     },
     "auto": {
       "name": "자동차 (하이브리드·주주환원)",
       "stage": "current",
-      "score": 56.0,
-      "rel_strength_90d": 0.081,
+      "score": 62.0,
+      "rel_strength_90d": 0.22,
       "summary": ""
     },
     "internet_ai": {
       "name": "인터넷·AI 서비스",
       "stage": "future",
-      "score": 53.2,
-      "rel_strength_90d": 0.025,
+      "score": 54.1,
+      "rel_strength_90d": 0.041,
       "summary": ""
     }
   },
@@ -99,9 +99,9 @@
       "name": "HD한국조선해양",
       "theme": "shipbuilding",
       "theme_name": "조선",
-      "price": 260500.0,
-      "per": 8.502235712653807,
-      "pbr": 1.3865011736027208,
+      "price": 254500.0,
+      "per": 8.306406867064853,
+      "pbr": 1.3545664056886466,
       "fair_value": 498781,
       "fair_confidence": "high",
       "fair_notes": [
@@ -109,14 +109,44 @@
         "BPS 187,883 × PBR 2 (비중 30%)"
       ],
       "entry_price": 473842,
-      "upside_pct": 0.915,
+      "upside_pct": 0.96,
       "scores": {
         "macro": 38.0,
-        "theme": 55.9,
-        "issue": 82.0,
+        "theme": 57.4,
+        "issue": 86.0,
         "valuation": 100
       },
-      "total": 75.2,
+      "total": 76.5,
+      "verdict": "buy_candidate",
+      "thesis_ok": true,
+      "flags": [],
+      "risks": [],
+      "catalysts": [],
+      "summary": ""
+    },
+    {
+      "code": "006400",
+      "name": "삼성SDI",
+      "theme": "battery_ess",
+      "theme_name": "2차전지·ESS (AI 데이터센터 전력 저장)",
+      "price": 468500.0,
+      "per": null,
+      "pbr": 1.71936069875406,
+      "fair_value": 681212,
+      "fair_confidence": "medium",
+      "fair_notes": [
+        "적자(EPS≤0) → PER 평가 제외",
+        "BPS 272,485 × PBR 2.5 (비중 40%)"
+      ],
+      "entry_price": 647151,
+      "upside_pct": 0.454,
+      "scores": {
+        "macro": 38.0,
+        "theme": 72.0,
+        "issue": 50.0,
+        "valuation": 100
+      },
+      "total": 71.2,
       "verdict": "buy_candidate",
       "thesis_ok": true,
       "flags": [],
@@ -129,9 +159,9 @@
       "name": "현대로템",
       "theme": "defense",
       "theme_name": "방산",
-      "price": 70200.0,
-      "per": 9.950389794472006,
-      "pbr": 2.488391053135302,
+      "price": 68600.0,
+      "per": 9.723600283486888,
+      "pbr": 2.4316755875367764,
       "fair_value": 160848,
       "fair_confidence": "high",
       "fair_notes": [
@@ -139,49 +169,19 @@
         "BPS 28,211 × PBR 3.5 (비중 20%)"
       ],
       "entry_price": 152806,
-      "upside_pct": 1.291,
+      "upside_pct": 1.345,
       "scores": {
         "macro": 38.0,
-        "theme": 51.4,
-        "issue": 70.0,
+        "theme": 50.0,
+        "issue": 66.0,
         "valuation": 100
       },
-      "total": 71.0,
+      "total": 69.7,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [
-        "적정가의 44% 수준 — 가치 함정 또는 재무 데이터 오류 점검 필요"
+        "적정가의 43% 수준 — 가치 함정 또는 재무 데이터 오류 점검 필요"
       ],
-      "risks": [],
-      "catalysts": [],
-      "summary": ""
-    },
-    {
-      "code": "006400",
-      "name": "삼성SDI",
-      "theme": "battery_ess",
-      "theme_name": "2차전지·ESS (AI 데이터센터 전력 저장)",
-      "price": 487500.0,
-      "per": null,
-      "pbr": 1.789089307668312,
-      "fair_value": 681212,
-      "fair_confidence": "medium",
-      "fair_notes": [
-        "적자(EPS≤0) → PER 평가 제외",
-        "BPS 272,485 × PBR 2.5 (비중 40%)"
-      ],
-      "entry_price": 647151,
-      "upside_pct": 0.397,
-      "scores": {
-        "macro": 38.0,
-        "theme": 70.0,
-        "issue": 50.0,
-        "valuation": 100
-      },
-      "total": 70.7,
-      "verdict": "buy_candidate",
-      "thesis_ok": true,
-      "flags": [],
       "risks": [],
       "catalysts": [],
       "summary": ""
@@ -191,9 +191,9 @@
       "name": "한화오션",
       "theme": "shipbuilding",
       "theme_name": "조선",
-      "price": 50700.0,
-      "per": 12.469257255287753,
-      "pbr": 2.517628364286424,
+      "price": 51100.0,
+      "per": 12.567634038366945,
+      "pbr": 2.537491309961267,
       "fair_value": 63314,
       "fair_confidence": "high",
       "fair_notes": [
@@ -201,14 +201,14 @@
         "BPS 20,138 × PBR 2 (비중 30%)"
       ],
       "entry_price": 60148,
-      "upside_pct": 0.249,
+      "upside_pct": 0.239,
       "scores": {
         "macro": 38.0,
-        "theme": 55.9,
+        "theme": 57.4,
         "issue": 78.0,
-        "valuation": 87.3
+        "valuation": 85.9
       },
-      "total": 69.7,
+      "total": 69.6,
       "verdict": "buy_candidate",
       "thesis_ok": true,
       "flags": [],
@@ -221,9 +221,9 @@
       "name": "기아",
       "theme": "auto",
       "theme_name": "자동차 (하이브리드·주주환원)",
-      "price": 98500.0,
-      "per": 5.154099733137984,
-      "pbr": 0.6255715882532263,
+      "price": 102800.0,
+      "per": 5.379101041285124,
+      "pbr": 0.6528808047962605,
       "fair_value": 136950,
       "fair_confidence": "high",
       "fair_notes": [
@@ -231,14 +231,14 @@
         "BPS 157,456 × PBR 0.9 (비중 40%)"
       ],
       "entry_price": 130102,
-      "upside_pct": 0.39,
+      "upside_pct": 0.332,
       "scores": {
         "macro": 38.0,
-        "theme": 56.0,
+        "theme": 62.0,
         "issue": 50.0,
-        "valuation": 100
+        "valuation": 99.8
       },
-      "total": 67.2,
+      "total": 68.6,
       "verdict": "buy_candidate",
       "thesis_ok": true,
       "flags": [],
@@ -251,9 +251,9 @@
       "name": "NAVER",
       "theme": "internet_ai",
       "theme_name": "인터넷·AI 서비스",
-      "price": 160700.0,
-      "per": 12.98480930833872,
-      "pbr": 0.8714939586542008,
+      "price": 157250.0,
+      "per": 12.706043956043956,
+      "pbr": 0.8527842252543439,
       "fair_value": 284200,
       "fair_confidence": "high",
       "fair_notes": [
@@ -261,14 +261,14 @@
         "BPS 184,396 × PBR 1.8 (비중 20%)"
       ],
       "entry_price": 269990,
-      "upside_pct": 0.769,
+      "upside_pct": 0.807,
       "scores": {
         "macro": 38.0,
-        "theme": 53.2,
+        "theme": 54.1,
         "issue": 20.0,
         "valuation": 100
       },
-      "total": 59.0,
+      "total": 59.2,
       "verdict": "avoid",
       "thesis_ok": true,
       "flags": [
@@ -280,28 +280,28 @@
       "summary": ""
     },
     {
-      "code": "005380",
-      "name": "현대차",
-      "theme": "auto",
-      "theme_name": "자동차 (하이브리드·주주환원)",
-      "price": 271500.0,
-      "per": 7.684469729133056,
-      "pbr": 0.6176898173321715,
-      "fair_value": 306625,
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "theme": "defense",
+      "theme_name": "방산",
+      "price": 633000.0,
+      "per": 22.15378154201519,
+      "pbr": 3.3626569771148085,
+      "fair_value": 703231,
       "fair_confidence": "high",
       "fair_notes": [
-        "× PER 7 (비중 60%)",
-        "BPS 439,541 × PBR 0.9 (비중 40%)"
+        "× PER 25 (비중 80%)",
+        "BPS 188,244 × PBR 3.5 (비중 20%)"
       ],
-      "entry_price": 291294,
-      "upside_pct": 0.129,
+      "entry_price": 668069,
+      "upside_pct": 0.111,
       "scores": {
         "macro": 38.0,
-        "theme": 56.0,
-        "issue": 50.0,
-        "valuation": 69.4
+        "theme": 50.0,
+        "issue": 70.0,
+        "valuation": 66.6
       },
-      "total": 56.5,
+      "total": 59.0,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -314,9 +314,9 @@
       "name": "하나금융지주",
       "theme": "value_up",
       "theme_name": "밸류업·주주환원 (금융)",
-      "price": 114500.0,
-      "per": 8.114812189936215,
-      "pbr": 0.6948827499150362,
+      "price": 108800.0,
+      "per": 7.710843373493976,
+      "pbr": 0.6602903335437199,
       "fair_value": 124244,
       "fair_confidence": "high",
       "fair_notes": [
@@ -324,14 +324,14 @@
         "BPS 164,776 × PBR 0.8 (비중 60%)"
       ],
       "entry_price": 118032,
-      "upside_pct": 0.085,
+      "upside_pct": 0.142,
       "scores": {
         "macro": 38.0,
         "theme": 57.1,
         "issue": 54.0,
-        "valuation": 62.8
+        "valuation": 71.3
       },
-      "total": 55.5,
+      "total": 58.4,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -344,9 +344,9 @@
       "name": "신한지주",
       "theme": "value_up",
       "theme_name": "밸류업·주주환원 (금융)",
-      "price": 84500.0,
-      "per": 8.378780366881507,
-      "pbr": 0.6956564691935324,
+      "price": 83100.0,
+      "per": 8.239960337134358,
+      "pbr": 0.6841307998814503,
       "fair_value": 90577,
       "fair_confidence": "high",
       "fair_notes": [
@@ -354,74 +354,14 @@
         "BPS 121,468 × PBR 0.8 (비중 60%)"
       ],
       "entry_price": 86048,
-      "upside_pct": 0.072,
+      "upside_pct": 0.09,
       "scores": {
         "macro": 38.0,
         "theme": 57.1,
         "issue": 54.0,
-        "valuation": 60.8
+        "valuation": 63.5
       },
-      "total": 54.8,
-      "verdict": "watch",
-      "thesis_ok": true,
-      "flags": [],
-      "risks": [],
-      "catalysts": [],
-      "summary": ""
-    },
-    {
-      "code": "012450",
-      "name": "한화에어로스페이스",
-      "theme": "defense",
-      "theme_name": "방산",
-      "price": 707000.0,
-      "per": 24.74363909984951,
-      "pbr": 3.7557637959244383,
-      "fair_value": 703231,
-      "fair_confidence": "high",
-      "fair_notes": [
-        "× PER 25 (비중 80%)",
-        "BPS 188,244 × PBR 3.5 (비중 20%)"
-      ],
-      "entry_price": 668069,
-      "upside_pct": -0.005,
-      "scores": {
-        "macro": 38.0,
-        "theme": 51.4,
-        "issue": 70.0,
-        "valuation": 49.2
-      },
-      "total": 53.3,
-      "verdict": "watch",
-      "thesis_ok": true,
-      "flags": [],
-      "risks": [],
-      "catalysts": [],
-      "summary": ""
-    },
-    {
-      "code": "267260",
-      "name": "HD현대일렉트릭",
-      "theme": "power_grid",
-      "theme_name": "전력기기 (변압기·전력망)",
-      "price": 511000.0,
-      "per": 25.142688447156072,
-      "pbr": 9.065748855693148,
-      "fair_value": 500350,
-      "fair_confidence": "high",
-      "fair_notes": [
-        "× PER 28 (비중 80%)",
-        "BPS 56,366 × PBR 4 (비중 20%)"
-      ],
-      "entry_price": 475332,
-      "upside_pct": -0.021,
-      "scores": {
-        "macro": 38.0,
-        "theme": 71.0,
-        "issue": 50.0,
-        "valuation": 46.9
-      },
-      "total": 52.4,
+      "total": 55.7,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -434,9 +374,9 @@
       "name": "셀트리온",
       "theme": "bio",
       "theme_name": "바이오 (CDMO·플랫폼 기술수출)",
-      "price": 224000.0,
-      "per": 52.855120339782914,
-      "pbr": 2.9937718852743846,
+      "price": 207500.0,
+      "per": 48.96177442189712,
+      "pbr": 2.7732485097965838,
       "fair_value": 212426,
       "fair_confidence": "high",
       "fair_notes": [
@@ -444,14 +384,44 @@
         "BPS 74,822 × PBR 4 (비중 20%)"
       ],
       "entry_price": 201805,
-      "upside_pct": -0.052,
+      "upside_pct": 0.024,
       "scores": {
         "macro": 38.0,
         "theme": 65.0,
-        "issue": 62.0,
-        "valuation": 42.2
+        "issue": 58.0,
+        "valuation": 53.6
       },
-      "total": 52.2,
+      "total": 55.2,
+      "verdict": "watch",
+      "thesis_ok": true,
+      "flags": [],
+      "risks": [],
+      "catalysts": [],
+      "summary": ""
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "theme": "auto",
+      "theme_name": "자동차 (하이브리드·주주환원)",
+      "price": 297500.0,
+      "per": 8.42036738275169,
+      "pbr": 0.6768424333566152,
+      "fair_value": 306625,
+      "fair_confidence": "high",
+      "fair_notes": [
+        "× PER 7 (비중 60%)",
+        "BPS 439,541 × PBR 0.9 (비중 40%)"
+      ],
+      "entry_price": 291294,
+      "upside_pct": 0.031,
+      "scores": {
+        "macro": 38.0,
+        "theme": 62.0,
+        "issue": 50.0,
+        "valuation": 54.6
+      },
+      "total": 52.8,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -464,9 +434,9 @@
       "name": "HD현대중공업",
       "theme": "shipbuilding",
       "theme_name": "조선",
-      "price": 262500.0,
-      "per": 16.717615590370652,
-      "pbr": 2.9486099410278013,
+      "price": 271500.0,
+      "per": 17.290790982040505,
+      "pbr": 3.0497051390058973,
       "fair_value": 251260,
       "fair_confidence": "high",
       "fair_notes": [
@@ -474,14 +444,14 @@
         "BPS 89,025 × PBR 2 (비중 30%)"
       ],
       "entry_price": 238697,
-      "upside_pct": -0.043,
+      "upside_pct": -0.075,
       "scores": {
         "macro": 38.0,
-        "theme": 55.9,
+        "theme": 57.4,
         "issue": 62.0,
-        "valuation": 43.6
+        "valuation": 38.8
       },
-      "total": 50.4,
+      "total": 49.1,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -490,28 +460,28 @@
       "summary": ""
     },
     {
-      "code": "012330",
-      "name": "현대모비스",
-      "theme": "auto",
-      "theme_name": "자동차 (하이브리드·주주환원)",
-      "price": 383500.0,
-      "per": 9.664331434907515,
-      "pbr": 0.6955969709336598,
-      "fair_value": 365141,
+      "code": "267260",
+      "name": "HD현대일렉트릭",
+      "theme": "power_grid",
+      "theme_name": "전력기기 (변압기·전력망)",
+      "price": 554000.0,
+      "per": 27.258413698090926,
+      "pbr": 9.828620090125252,
+      "fair_value": 500350,
       "fair_confidence": "high",
       "fair_notes": [
-        "× PER 7 (비중 60%)",
-        "BPS 551,325 × PBR 0.9 (비중 40%)"
+        "× PER 28 (비중 80%)",
+        "BPS 56,366 × PBR 4 (비중 20%)"
       ],
-      "entry_price": 346884,
-      "upside_pct": -0.048,
+      "entry_price": 475332,
+      "upside_pct": -0.097,
       "scores": {
         "macro": 38.0,
-        "theme": 56.0,
+        "theme": 72.8,
         "issue": 50.0,
-        "valuation": 42.8
+        "valuation": 35.5
       },
-      "total": 47.2,
+      "total": 48.8,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -524,9 +494,9 @@
       "name": "KB금융",
       "theme": "value_up",
       "theme_name": "밸류업·주주환원 (금융)",
-      "price": 143500.0,
-      "per": 9.493252183117226,
-      "pbr": 0.8714451414656068,
+      "price": 139300.0,
+      "per": 9.215400899708918,
+      "pbr": 0.8459394300080768,
       "fair_value": 127412,
       "fair_confidence": "high",
       "fair_notes": [
@@ -534,14 +504,14 @@
         "BPS 164,669 × PBR 0.8 (비중 60%)"
       ],
       "entry_price": 121041,
-      "upside_pct": -0.112,
+      "upside_pct": -0.085,
       "scores": {
         "macro": 38.0,
         "theme": 57.1,
-        "issue": 50.0,
-        "valuation": 33.2
+        "issue": 54.0,
+        "valuation": 37.2
       },
-      "total": 44.1,
+      "total": 46.5,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -554,9 +524,9 @@
       "name": "SK하이닉스",
       "theme": "ai_semiconductor",
       "theme_name": "반도체·AI 인프라 (HBM, 메모리)",
-      "price": 1221000.0,
-      "per": 20.71071155966415,
-      "pbr": 7.109128913368772,
+      "price": 1205000.0,
+      "per": 20.439318123992877,
+      "pbr": 7.01597079492987,
       "fair_value": 910782,
       "fair_confidence": "high",
       "fair_notes": [
@@ -564,14 +534,44 @@
         "BPS 171,751 × PBR 1.8 (비중 20%)"
       ],
       "entry_price": 865243,
-      "upside_pct": -0.254,
+      "upside_pct": -0.244,
       "scores": {
         "macro": 38.0,
-        "theme": 77.8,
+        "theme": 76.8,
         "issue": 58.0,
-        "valuation": 11.9
+        "valuation": 13.4
       },
-      "total": 43.8,
+      "total": 44.1,
+      "verdict": "watch",
+      "thesis_ok": true,
+      "flags": [],
+      "risks": [],
+      "catalysts": [],
+      "summary": ""
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "theme": "auto",
+      "theme_name": "자동차 (하이브리드·주주환원)",
+      "price": 447500.0,
+      "per": 11.277153369285822,
+      "pbr": 0.8116809504375821,
+      "fair_value": 365141,
+      "fair_confidence": "high",
+      "fair_notes": [
+        "× PER 7 (비중 60%)",
+        "BPS 551,325 × PBR 0.9 (비중 40%)"
+      ],
+      "entry_price": 346884,
+      "upside_pct": -0.184,
+      "scores": {
+        "macro": 38.0,
+        "theme": 62.0,
+        "issue": 50.0,
+        "valuation": 22.4
+      },
+      "total": 41.5,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -584,9 +584,9 @@
       "name": "한전기술",
       "theme": "nuclear",
       "theme_name": "원전·SMR",
-      "price": 74500.0,
-      "per": 33.34825425246195,
-      "pbr": 4.534940345751156,
+      "price": 78150.0,
+      "per": 34.982094897045656,
+      "pbr": 4.7571219868517165,
       "fair_value": 61830,
       "fair_confidence": "high",
       "fair_notes": [
@@ -594,44 +594,14 @@
         "BPS 16,428 × PBR 2.5 (비중 20%)"
       ],
       "entry_price": 58738,
-      "upside_pct": -0.17,
+      "upside_pct": -0.209,
       "scores": {
         "macro": 38.0,
-        "theme": 52.0,
-        "issue": 62.0,
-        "valuation": 24.5
-      },
-      "total": 42.8,
-      "verdict": "watch",
-      "thesis_ok": true,
-      "flags": [],
-      "risks": [],
-      "catalysts": [],
-      "summary": ""
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "theme": "ai_semiconductor",
-      "theme_name": "반도체·AI 인프라 (HBM, 메모리)",
-      "price": 920000.0,
-      "per": 101.11001208924057,
-      "pbr": 7.284128517363145,
-      "fair_value": 176494,
-      "fair_confidence": "high",
-      "fair_notes": [
-        "× PER 18 (비중 80%)",
-        "BPS 126,302 × PBR 1.8 (비중 20%)"
-      ],
-      "entry_price": 167669,
-      "upside_pct": -0.808,
-      "scores": {
-        "macro": 38.0,
-        "theme": 77.8,
+        "theme": 54.4,
         "issue": 58.0,
-        "valuation": 0
+        "valuation": 18.7
       },
-      "total": 39.6,
+      "total": 40.3,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -644,9 +614,9 @@
       "name": "한미반도체",
       "theme": "ai_semiconductor",
       "theme_name": "반도체·AI 인프라 (HBM, 메모리)",
-      "price": 164900.0,
-      "per": 73.84684281236005,
-      "pbr": 22.657323440505632,
+      "price": 175900.0,
+      "per": 78.7729511867443,
+      "pbr": 24.168727672437484,
       "fair_value": 34775,
       "fair_confidence": "high",
       "fair_notes": [
@@ -654,14 +624,44 @@
         "BPS 7,278 × PBR 1.8 (비중 20%)"
       ],
       "entry_price": 33036,
-      "upside_pct": -0.789,
+      "upside_pct": -0.802,
       "scores": {
         "macro": 38.0,
-        "theme": 77.8,
+        "theme": 76.8,
         "issue": 54.0,
         "valuation": 0
       },
-      "total": 38.6,
+      "total": 38.4,
+      "verdict": "watch",
+      "thesis_ok": true,
+      "flags": [],
+      "risks": [],
+      "catalysts": [],
+      "summary": ""
+    },
+    {
+      "code": "009150",
+      "name": "삼성전기",
+      "theme": "ai_semiconductor",
+      "theme_name": "반도체·AI 인프라 (HBM, 메모리)",
+      "price": 978000.0,
+      "per": 107.48433893834488,
+      "pbr": 7.743345315196909,
+      "fair_value": 176494,
+      "fair_confidence": "high",
+      "fair_notes": [
+        "× PER 18 (비중 80%)",
+        "BPS 126,302 × PBR 1.8 (비중 20%)"
+      ],
+      "entry_price": 167669,
+      "upside_pct": -0.82,
+      "scores": {
+        "macro": 38.0,
+        "theme": 76.8,
+        "issue": 54.0,
+        "valuation": 0
+      },
+      "total": 38.4,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -674,9 +674,9 @@
       "name": "LS ELECTRIC",
       "theme": "power_grid",
       "theme_name": "전력기기 (변압기·전력망)",
-      "price": 144100.0,
-      "per": 75.40554683411827,
-      "pbr": 10.352011494252874,
+      "price": 153400.0,
+      "per": 80.27210884353741,
+      "pbr": 11.020114942528735,
       "fair_value": 53942,
       "fair_confidence": "high",
       "fair_notes": [
@@ -684,14 +684,44 @@
         "BPS 13,920 × PBR 4 (비중 20%)"
       ],
       "entry_price": 51245,
-      "upside_pct": -0.626,
+      "upside_pct": -0.648,
       "scores": {
         "macro": 38.0,
-        "theme": 71.0,
+        "theme": 72.8,
         "issue": 58.0,
         "valuation": 0
       },
-      "total": 38.0,
+      "total": 38.4,
+      "verdict": "watch",
+      "thesis_ok": true,
+      "flags": [],
+      "risks": [],
+      "catalysts": [],
+      "summary": ""
+    },
+    {
+      "code": "298040",
+      "name": "효성중공업",
+      "theme": "power_grid",
+      "theme_name": "전력기기 (변압기·전력망)",
+      "price": 2181000.0,
+      "per": 39.117567931127255,
+      "pbr": 8.63574270950882,
+      "fair_value": 1450956,
+      "fair_confidence": "high",
+      "fair_notes": [
+        "× PER 28 (비중 80%)",
+        "BPS 252,555 × PBR 4 (비중 20%)"
+      ],
+      "entry_price": 1378408,
+      "upside_pct": -0.335,
+      "scores": {
+        "macro": 38.0,
+        "theme": 72.8,
+        "issue": 58.0,
+        "valuation": 0
+      },
+      "total": 38.4,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -704,9 +734,9 @@
       "name": "로보티즈",
       "theme": "robotics",
       "theme_name": "휴머노이드·피지컬 AI (액추에이터·센서)",
-      "price": 289500.0,
-      "per": 767.9045092838196,
-      "pbr": 13.336711659833233,
+      "price": 279000.0,
+      "per": 740.053050397878,
+      "pbr": 12.852996729165707,
       "fair_value": 41128,
       "fair_confidence": "high",
       "fair_notes": [
@@ -714,7 +744,7 @@
         "BPS 21,707 × PBR 6 (비중 20%)"
       ],
       "entry_price": 39072,
-      "upside_pct": -0.858,
+      "upside_pct": -0.853,
       "scores": {
         "macro": 38.0,
         "theme": 75.0,
@@ -730,42 +760,13 @@
       "summary": ""
     },
     {
-      "code": "298040",
-      "name": "효성중공업",
-      "theme": "power_grid",
-      "theme_name": "전력기기 (변압기·전력망)",
-      "price": 2070000.0,
-      "per": null,
-      "pbr": null,
-      "fair_value": 642500,
-      "fair_confidence": "low",
-      "fair_notes": [
-        "재무지표 없음 → 3년 주가 중앙값을 임시 기준으로 사용"
-      ],
-      "entry_price": 610375,
-      "upside_pct": -0.69,
-      "scores": {
-        "macro": 38.0,
-        "theme": 71.0,
-        "issue": 54.0,
-        "valuation": 0
-      },
-      "total": 37.0,
-      "verdict": "watch",
-      "thesis_ok": true,
-      "flags": [],
-      "risks": [],
-      "catalysts": [],
-      "summary": ""
-    },
-    {
       "code": "277810",
       "name": "레인보우로보틱스",
       "theme": "robotics",
       "theme_name": "휴머노이드·피지컬 AI (액추에이터·센서)",
-      "price": 571000.0,
-      "per": 7821.917808219178,
-      "pbr": 82.76561820553704,
+      "price": 543000.0,
+      "per": 7438.356164383562,
+      "pbr": 78.7070589940571,
       "fair_value": 11199,
       "fair_confidence": "high",
       "fair_notes": [
@@ -773,7 +774,7 @@
         "BPS 6,899 × PBR 6 (비중 20%)"
       ],
       "entry_price": 10639,
-      "upside_pct": -0.98,
+      "upside_pct": -0.979,
       "scores": {
         "macro": 38.0,
         "theme": 75.0,
@@ -793,9 +794,9 @@
       "name": "삼성중공업",
       "theme": "shipbuilding",
       "theme_name": "조선",
-      "price": 15610.0,
-      "per": 25.177419354838708,
-      "pbr": 3.2139180564134238,
+      "price": 15800.0,
+      "per": 25.483870967741936,
+      "pbr": 3.2530368540251184,
       "fair_value": 10726,
       "fair_confidence": "high",
       "fair_notes": [
@@ -803,14 +804,44 @@
         "BPS 4,857 × PBR 2 (비중 30%)"
       ],
       "entry_price": 10190,
-      "upside_pct": -0.313,
+      "upside_pct": -0.321,
       "scores": {
         "macro": 38.0,
-        "theme": 55.9,
-        "issue": 58.0,
-        "valuation": 3.1
+        "theme": 57.4,
+        "issue": 62.0,
+        "valuation": 1.8
       },
-      "total": 35.3,
+      "total": 36.2,
+      "verdict": "watch",
+      "thesis_ok": true,
+      "flags": [],
+      "risks": [],
+      "catalysts": [],
+      "summary": ""
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "theme": "nuclear",
+      "theme_name": "원전·SMR",
+      "price": 51800.0,
+      "per": 392.42424242424244,
+      "pbr": 4.2612701546561365,
+      "fair_value": 9246,
+      "fair_confidence": "high",
+      "fair_notes": [
+        "× PER 30 (비중 80%)",
+        "BPS 12,156 × PBR 2.5 (비중 20%)"
+      ],
+      "entry_price": 8784,
+      "upside_pct": -0.822,
+      "scores": {
+        "macro": 38.0,
+        "theme": 54.4,
+        "issue": 62.0,
+        "valuation": 0
+      },
+      "total": 34.8,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [],
@@ -823,9 +854,9 @@
       "name": "알테오젠",
       "theme": "bio",
       "theme_name": "바이오 (CDMO·플랫폼 기술수출)",
-      "price": 180000.0,
-      "per": 88.84501480750247,
-      "pbr": 28.337531486146094,
+      "price": 180900.0,
+      "per": 89.28923988153998,
+      "pbr": 28.479219143576827,
       "fair_value": 78018,
       "fair_confidence": "high",
       "fair_notes": [
@@ -833,7 +864,7 @@
         "BPS 6,352 × PBR 4 (비중 20%)"
       ],
       "entry_price": 74117,
-      "upside_pct": -0.567,
+      "upside_pct": -0.569,
       "scores": {
         "macro": 38.0,
         "theme": 65.0,
@@ -849,75 +880,13 @@
       "summary": ""
     },
     {
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "theme": "nuclear",
-      "theme_name": "원전·SMR",
-      "price": 48850.0,
-      "per": 370.07575757575756,
-      "pbr": 4.018591641987496,
-      "fair_value": 9246,
-      "fair_confidence": "high",
-      "fair_notes": [
-        "× PER 30 (비중 80%)",
-        "BPS 12,156 × PBR 2.5 (비중 20%)"
-      ],
-      "entry_price": 8784,
-      "upside_pct": -0.811,
-      "scores": {
-        "macro": 38.0,
-        "theme": 52.0,
-        "issue": 62.0,
-        "valuation": 0
-      },
-      "total": 34.2,
-      "verdict": "watch",
-      "thesis_ok": true,
-      "flags": [],
-      "risks": [],
-      "catalysts": [],
-      "summary": ""
-    },
-    {
-      "code": "005930",
-      "name": "삼성전자",
-      "theme": "ai_semiconductor",
-      "theme_name": "반도체·AI 인프라 (HBM, 메모리)",
-      "price": 179100.0,
-      "per": 27.285191956124315,
-      "pbr": 2.7985686829070113,
-      "fair_value": 117561,
-      "fair_confidence": "high",
-      "fair_notes": [
-        "× PER 18 (비중 80%)",
-        "BPS 63,997 × PBR 1.8 (비중 20%)"
-      ],
-      "entry_price": 111683,
-      "upside_pct": -0.344,
-      "scores": {
-        "macro": 38.0,
-        "theme": 77.8,
-        "issue": 35.0,
-        "valuation": 0
-      },
-      "total": 33.9,
-      "verdict": "watch",
-      "thesis_ok": true,
-      "flags": [
-        "위험 공시: 유상증자결정(종속회사의주요경영사항)               (20261209)"
-      ],
-      "risks": [],
-      "catalysts": [],
-      "summary": ""
-    },
-    {
       "code": "079550",
       "name": "LIG넥스원",
       "theme": "defense",
       "theme_name": "방산",
-      "price": 421000.0,
-      "per": 36.55783258075721,
-      "pbr": 6.430917284044909,
+      "price": 388000.0,
+      "per": 33.69225425494964,
+      "pbr": 5.926831131138776,
       "fair_value": 276146,
       "fair_confidence": "high",
       "fair_notes": [
@@ -925,14 +894,14 @@
         "BPS 65,465 × PBR 3.5 (비중 20%)"
       ],
       "entry_price": 262339,
-      "upside_pct": -0.344,
+      "upside_pct": -0.288,
       "scores": {
         "macro": 38.0,
-        "theme": 51.4,
-        "issue": 47.0,
-        "valuation": 0
+        "theme": 50.0,
+        "issue": 55.0,
+        "valuation": 6.8
       },
-      "total": 30.3,
+      "total": 34.3,
       "verdict": "watch",
       "thesis_ok": true,
       "flags": [
@@ -943,13 +912,45 @@
       "summary": ""
     },
     {
+      "code": "005930",
+      "name": "삼성전자",
+      "theme": "ai_semiconductor",
+      "theme_name": "반도체·AI 인프라 (HBM, 메모리)",
+      "price": 177500.0,
+      "per": 27.041438147471055,
+      "pbr": 2.773567510977077,
+      "fair_value": 117561,
+      "fair_confidence": "high",
+      "fair_notes": [
+        "× PER 18 (비중 80%)",
+        "BPS 63,997 × PBR 1.8 (비중 20%)"
+      ],
+      "entry_price": 111683,
+      "upside_pct": -0.338,
+      "scores": {
+        "macro": 38.0,
+        "theme": 76.8,
+        "issue": 35.0,
+        "valuation": 0
+      },
+      "total": 33.6,
+      "verdict": "watch",
+      "thesis_ok": true,
+      "flags": [
+        "위험 공시: 유상증자결정(종속회사의주요경영사항)               (20261209)"
+      ],
+      "risks": [],
+      "catalysts": [],
+      "summary": ""
+    },
+    {
       "code": "207940",
       "name": "삼성바이오로직스",
       "theme": "bio",
       "theme_name": "바이오 (CDMO·플랫폼 기술수출)",
-      "price": 1504000.0,
-      "per": 57.077798861480076,
-      "pbr": 9.412000300382989,
+      "price": 1352000.0,
+      "per": 51.309297912713475,
+      "pbr": 8.460787504067687,
       "fair_value": 1076437,
       "fair_confidence": "high",
       "fair_notes": [
@@ -957,22 +958,20 @@
         "BPS 159,796 × PBR 4 (비중 20%)"
       ],
       "entry_price": 1022615,
-      "upside_pct": -0.284,
+      "upside_pct": -0.204,
       "scores": {
         "macro": 38.0,
         "theme": 65.0,
-        "issue": 0,
-        "valuation": 7.4
+        "issue": 9.0,
+        "valuation": 19.4
       },
-      "total": 24.5,
+      "total": 31.0,
       "verdict": "avoid",
       "thesis_ok": true,
       "flags": [
         "위험 공시: 유상증자또는주식관련사채등의발행결과(자율공시)               (20261117)",
         "위험 공시: 유상증자또는주식관련사채등의청약결과(자율공시)               (20261116)",
-        "위험 공시: 유상증자또는주식관련사채등의청약결과(자율공시)               (20261111)",
-        "위험 공시: 유상증자신주발행가액(안내공시)               (20261105)",
-        "위험 공시: [기재정정]주요사항보고서(유상증자결정) (20261105)"
+        "위험 공시: 유상증자또는주식관련사채등의청약결과(자율공시)               (20261111)"
       ],
       "risks": [],
       "catalysts": [],
@@ -983,9 +982,9 @@
       "name": "LG에너지솔루션",
       "theme": "battery_ess",
       "theme_name": "2차전지·ESS (AI 데이터센터 전력 저장)",
-      "price": 345500.0,
+      "price": 355500.0,
       "per": null,
-      "pbr": 3.999259182090727,
+      "pbr": 4.115011980414627,
       "fair_value": 215978,
       "fair_confidence": "medium",
       "fair_notes": [
@@ -993,20 +992,19 @@
         "BPS 86,391 × PBR 2.5 (비중 40%)"
       ],
       "entry_price": 205179,
-      "upside_pct": -0.375,
+      "upside_pct": -0.392,
       "scores": {
         "macro": 38.0,
-        "theme": 70.0,
-        "issue": 5.0,
+        "theme": 72.0,
+        "issue": 24.0,
         "valuation": 0
       },
-      "total": 24.4,
+      "total": 29.7,
       "verdict": "avoid",
       "thesis_ok": true,
       "flags": [
         "위험 공시: [기재정정]유상증자결정(종속회사의주요경영사항)               (20261201)",
-        "위험 공시: 불성실공시법인지정               (20261102)",
-        "위험 공시: 불성실공시법인지정예고               (20261016)"
+        "위험 공시: 불성실공시법인지정               (20261102)"
       ],
       "risks": [],
       "catalysts": [],

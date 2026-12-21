@@ -26,12 +26,12 @@
     "invested": 820152.6666666665
   },
   "000270": {
-    "tranches": 2,
-    "last_buy_price": 85985.9,
-    "last_buy_date": "2026-11-23",
-    "peak_qty": 15,
+    "tranches": 3,
+    "last_buy_price": 103002.9,
+    "last_buy_date": "2026-12-21",
+    "peak_qty": 22,
     "sold_levels": [],
-    "invested": 1363011.65
+    "invested": 2084031.9499999997
   },
   "006400": {
     "tranches": 0,
